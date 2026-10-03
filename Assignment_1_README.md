@@ -56,3 +56,4 @@ source tf_env/bin/activate  # On Windows: tf_env\Scripts\activate
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 Run the Notebook:
 Open ML_Assign._1_.ipynb in VS Code or Jupyter Notebook, select the tf_env kernel, and run all cells.
+Thanks for checking out the project.
