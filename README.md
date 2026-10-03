@@ -40,3 +40,19 @@ The pipeline is designed using Scikit-Learn to ensure **strict separation betwee
 ├── ML_Assign._1_.ipynb   # Main Jupyter Notebook with EDA & preprocessing
 ├── bank.csv                       # Dataset file (or download from Kaggle link)
 ├── README.md                      # Project documentation
+
+
+##🚀 How to Run
+Clone this repository:
+
+Bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+cd <REPOSITORY_FOLDER>
+Set up virtual environment & install requirements:
+
+Bash
+python -m venv tf_env
+source tf_env/bin/activate  # On Windows: tf_env\Scripts\activate
+pip install numpy pandas matplotlib seaborn scikit-learn jupyter
+Run the Notebook:
+Open ML_Assign._1_.ipynb in VS Code or Jupyter Notebook, select the tf_env kernel, and run all cells.
