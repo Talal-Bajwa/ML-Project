@@ -34,8 +34,8 @@ The baseline evaluation uses the leakage-free preprocessing pipeline established
 
 | Model | Accuracy | F1-Score | ROC-AUC |
 | :--- | :---: | :---: | :---: |
-| **Gaussian Naive Bayes** | 0.7112 | 0.6348 | 0.7993[cite: 9] |
-| **Decision Tree (`max_depth=5`)** | **0.7952** | **0.7891** | **0.8613**[cite: 9] |
+| **Gaussian Naive Bayes** | 0.7112 | 0.6348 | 0.7993 |
+| **Decision Tree** | **0.7952** | **0.7891** | **0.8613** |
 
 ---
 
